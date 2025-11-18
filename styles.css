@@ -1,0 +1,202 @@
+/* styles.css */
+
+/* --- ESTILOS GLOBALES Y RESETEO --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #000000; /* Fondo negro característico */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #FFA500; /* Naranja Pornhub al pasar el mouse */
+}
+
+/* --- HEADER --- */
+header {
+    background-color: black;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #FFA500;
+    flex-wrap: wrap; /* Para que se adapte a móviles */
+}
+
+.logo img {
+    height: 100px; /* Ajusta el tamaño del logo */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input[type="text"] {
+    background-color: #282828;
+    border: 1px solid #444444;
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+    width: 250px;
+}
+
+.search-bar button {
+    background-color: #FFA500;
+    color: #000000;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #ff8800; /* Un naranja más oscuro */
+}
+
+/* --- CONTENIDO PRINCIPAL (MAIN) --- */
+main {
+    padding: 20px;
+}
+
+/* Estilo para los títulos de las secciones */
+main section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #444;
+}
+
+/* --- SECCIÓN DE VIDEOS DESTACADOS --- */
+.featured-videos {
+    margin-bottom: 40px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.video-thumbnail {
+    background-color: #1c1c1c;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-thumbnail:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.5);
+}
+
+.video-thumbnail img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover; /* Para que las imágenes no se deformen */
+    display: block;
+}
+
+.video-thumbnail h3 {
+    padding: 10px;
+    font-size: 16px;
+    font-weight: normal;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Añade "..." si el título es muy largo */
+}
+
+/* --- SECCIÓN DE CATEGORÍAS POPULARES --- */
+.popular-categories {
+    margin-bottom: 40px;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.category-item {
+    background-color: #282828;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.category-item:hover {
+    background-color: #FFA500;
+    color: #000000;
+}
+
+/* --- SECCIÓN DE MODELOS POPULARES --- */
+.popular-models {
+    margin-bottom: 40px;
+}
+
+.model-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.model-card {
+    text-align: center;
+    cursor: pointer;
+}
+
+.model-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #444;
+    transition: border-color 0.3s ease;
+}
+
+.model-card:hover img {
+    border-color: #FFA500;
+}
+
+.model-card p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #1c1c1c;
+    color: #888888;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #444;
+    margin-top: 40px;
+}
